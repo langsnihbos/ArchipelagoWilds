@@ -1,0 +1,2 @@
+# ArchipelagoWilds
+web
